@@ -6,6 +6,8 @@ simplified nearest-neighbor thermodynamic melting temperature estimates.
 
 from typing import List, Tuple, Dict
 
+import utils.transport
+import utils.session
 # Kyte & Doolittle hydropathy scale (1982)
 KYTE_DOOLITTLE = {
     'A': 1.8,  'R': -4.5, 'N': -3.5, 'D': -3.5, 'C': 2.5,
